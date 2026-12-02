@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:23:20.111Z",
+  "generatedAt": "2026-12-02T14:13:24.233Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
@@ -91,7 +91,7 @@
           "baseSalePrice": 249,
           "price": 299,
           "salePrice": 299,
-          "stock": 19957
+          "stock": 19956
         }
       ]
     },
@@ -148,9 +148,10 @@
           "barcode": "TYBDDXOBSPAJXYM779",
           "sku": "DRFT",
           "attributes": {
-            "Menşei": "TR",
+            "Renk": "dtf",
             "Kullanım Talimatı/Uyarıları": "kuru ve temiz bölgeye uygulayınız",
-            "Bakım Talimatları (Genel)": "Ürünün kullanım ömrünü korumak için ürüne özel bakım talimatlarını takip ediniz."
+            "Bakım Talimatları (Genel)": "Ürünün kullanım ömrünü korumak için ürüne özel bakım talimatlarını takip ediniz.",
+            "Menşei": "TR"
           },
           "basePrice": 299,
           "baseSalePrice": 299,
@@ -341,8 +342,8 @@
       ],
       "variants": [
         {
-          "barcode": "TYBB3TF1EK3LGSW429",
-          "sku": "yrm",
+          "barcode": "TYBXGCJPFDPPDV3J40",
+          "sku": "yrm kp",
           "attributes": {
             "Renk": "Beyaz",
             "Menşei": "TR",
@@ -356,8 +357,8 @@
           "stock": 0
         },
         {
-          "barcode": "TYBXGCJPFDPPDV3J40",
-          "sku": "yrm kp",
+          "barcode": "TYBB3TF1EK3LGSW429",
+          "sku": "yrm",
           "attributes": {
             "Renk": "Beyaz",
             "Menşei": "TR",
@@ -2100,7 +2101,7 @@
           "baseSalePrice": 281,
           "price": 337,
           "salePrice": 337,
-          "stock": 982
+          "stock": 981
         }
       ]
     },
@@ -4308,7 +4309,7 @@
           "baseSalePrice": 199,
           "price": 239,
           "salePrice": 239,
-          "stock": 1988
+          "stock": 1987
         }
       ]
     },
@@ -5997,10 +5998,10 @@
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Özellik": "Diğer",
-            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Paket Görseli (ön)": "",
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6151,10 +6152,10 @@
             "Renk": "Beyaz",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6405,10 +6406,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (arka)": "",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 199,
           "baseSalePrice": 199,
@@ -6436,7 +6437,9 @@
         {
           "barcode": "RM-8690012560977",
           "sku": "",
-          "attributes": {},
+          "attributes": {
+            "Menşei": "TR"
+          },
           "basePrice": 353,
           "baseSalePrice": 353,
           "price": 424,
@@ -6684,7 +6687,7 @@
           "baseSalePrice": 197,
           "price": 236,
           "salePrice": 236,
-          "stock": 19947
+          "stock": 19946
         }
       ]
     },
@@ -6893,8 +6896,8 @@
             "Renk": "Kırmızı",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
-            "Üretici Adı": "NKT GROUP",
-            "Birincil İthalatçı Adı": "NKT GROUP"
+            "Birincil İthalatçı Adı": "NKT GROUP",
+            "Üretici Adı": "NKT GROUP"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
