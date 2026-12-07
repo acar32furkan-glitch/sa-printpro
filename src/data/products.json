@@ -1,8 +1,76 @@
 {
-  "generatedAt": "2026-12-06T22:59:30.786Z",
+  "generatedAt": "2026-12-07T16:29:02.647Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
+    {
+      "id": "1264789536",
+      "name": "Hoşgeldin 2027 mutlu yıllar folyo sticker duvar yılbaşı cam vitrin etiket süs",
+      "slug": "hosgeldin-2027-mutlu-yillar-folyo-sticker-duvar-yilbasi-cam-vitrin-etiket-sus-1264789536",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "3465",
+        "name": "Duvar Sticker",
+        "slug": "duvar-sticker"
+      },
+      "descriptionHtml": "Hoşgeldin 2027 mutlu yıllar sticker duvar yılbaşı cam vitrin etiket süs. Beyaz renk kolay uygulanır sökülür kağıt değil folyodur- süslemelerinizi renklendirecek &quot. 2027&quot. folyo sticker. Cam vitrinlerinizde, duvarlarınızda ve kapılarınızda kolayca uygulayabileceğiniz dekoratif etiket. Yeni yıla özel tasarımıyla ev ve iş yerlerinize şık bir görünüm kazandırır. uygulanabilir yapısıyla zamandan tasarruf sağlar ve pratik bir kullanım sunar. Yüksek kaliteli malzemesi sayesinde uzun ömürlü ve dayanıklıdır. cam dükkan camı süsü",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2051/prod/QC_PREP/20261206/18/58a91eaa-327e-367c-abf1-b1b6573bfc2c/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2050/prod/QC_PREP/20261206/18/32261a44-0958-36bf-ab4d-fce796c4ab4b/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2052/prod/QC_PREP/20261206/18/6d6ebfa6-2bfc-339e-9a04-58b054087004/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2051/prod/QC_PREP/20261206/18/faae7586-c2fd-3b06-8bf4-d6950eca7fcc/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "4323454765641",
+          "sku": "2027af",
+          "attributes": {
+            "Boyut/Ebat": "40 x 25"
+          },
+          "basePrice": 249.9,
+          "baseSalePrice": 249.9,
+          "price": 300,
+          "salePrice": 300,
+          "stock": 20000
+        },
+        {
+          "barcode": "356847365265745",
+          "sku": "2027afhr",
+          "attributes": {
+            "Boyut/Ebat": "120 x 80"
+          },
+          "basePrice": 1299,
+          "baseSalePrice": 1299,
+          "price": 1559,
+          "salePrice": 1559,
+          "stock": 20000
+        },
+        {
+          "barcode": "235498724636464",
+          "sku": "2027afyj",
+          "attributes": {
+            "Boyut/Ebat": "60 x 40"
+          },
+          "basePrice": 499,
+          "baseSalePrice": 499,
+          "price": 599,
+          "salePrice": 599,
+          "stock": 20000
+        },
+        {
+          "barcode": "123587652785452",
+          "sku": "2027afklı",
+          "attributes": {
+            "Boyut/Ebat": "90 x 60"
+          },
+          "basePrice": 799,
+          "baseSalePrice": 799,
+          "price": 959,
+          "salePrice": 959,
+          "stock": 20000
+        }
+      ]
+    },
     {
       "id": "1200707154",
       "name": "Çok güzelsin araç iç ayna sticker",
@@ -342,8 +410,8 @@
       ],
       "variants": [
         {
-          "barcode": "TYBXGCJPFDPPDV3J40",
-          "sku": "yrm kp",
+          "barcode": "TYBB3TF1EK3LGSW429",
+          "sku": "yrm",
           "attributes": {
             "Renk": "Beyaz",
             "Menşei": "TR",
@@ -357,8 +425,8 @@
           "stock": 19993
         },
         {
-          "barcode": "TYBB3TF1EK3LGSW429",
-          "sku": "yrm",
+          "barcode": "TYBXGCJPFDPPDV3J40",
+          "sku": "yrm kp",
           "attributes": {
             "Renk": "Beyaz",
             "Menşei": "TR",
@@ -4720,28 +4788,28 @@
       ],
       "variants": [
         {
-          "barcode": "29572975290749260",
-          "sku": "ktm12",
-          "attributes": {
-            "Menşei": "TR"
-          },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
-        },
-        {
           "barcode": "2876824768972486752897",
           "sku": "ktm",
           "attributes": {
             "Menşei": "TR"
           },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "basePrice": 299,
+          "baseSalePrice": 299,
+          "price": 359,
+          "salePrice": 359,
+          "stock": 1933
+        },
+        {
+          "barcode": "29572975290749260",
+          "sku": "ktm12",
+          "attributes": {
+            "Menşei": "TR"
+          },
+          "basePrice": 299,
+          "baseSalePrice": 299,
+          "price": 359,
+          "salePrice": 359,
+          "stock": 1933
         }
       ]
     },
@@ -6035,10 +6103,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6054,10 +6122,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6152,10 +6220,10 @@
             "Renk": "Beyaz",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6406,10 +6474,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 199,
           "baseSalePrice": 199,
@@ -6687,7 +6755,7 @@
           "baseSalePrice": 197,
           "price": 236,
           "salePrice": 236,
-          "stock": 19946
+          "stock": 19945
         }
       ]
     },
