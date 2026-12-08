@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:29:02.647Z",
+  "generatedAt": "2026-12-08T05:29:05.670Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
@@ -159,7 +159,7 @@
           "baseSalePrice": 249,
           "price": 299,
           "salePrice": 299,
-          "stock": 19955
+          "stock": 19953
         }
       ]
     },
@@ -418,11 +418,11 @@
             "Özellik": "Katı",
             "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
           },
-          "basePrice": 227,
-          "baseSalePrice": 227,
-          "price": 272,
-          "salePrice": 272,
-          "stock": 19993
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         },
         {
           "barcode": "TYBXGCJPFDPPDV3J40",
@@ -433,11 +433,11 @@
             "Özellik": "Katı",
             "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
           },
-          "basePrice": 227,
-          "baseSalePrice": 227,
-          "price": 272,
-          "salePrice": 272,
-          "stock": 19993
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -4793,11 +4793,11 @@
           "attributes": {
             "Menşei": "TR"
           },
-          "basePrice": 299,
-          "baseSalePrice": 299,
-          "price": 359,
-          "salePrice": 359,
-          "stock": 1933
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         },
         {
           "barcode": "29572975290749260",
@@ -4805,11 +4805,11 @@
           "attributes": {
             "Menşei": "TR"
           },
-          "basePrice": 299,
-          "baseSalePrice": 299,
-          "price": 359,
-          "salePrice": 359,
-          "stock": 1933
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -6220,10 +6220,10 @@
             "Renk": "Beyaz",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
+            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6474,10 +6474,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (arka)": "",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 199,
           "baseSalePrice": 199,
