@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:24:33.225Z",
+  "generatedAt": "2026-12-11T21:32:10.411Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
@@ -159,7 +159,7 @@
           "baseSalePrice": 249,
           "price": 299,
           "salePrice": 299,
-          "stock": 19953
+          "stock": 19951
         }
       ]
     },
@@ -418,11 +418,11 @@
             "Özellik": "Katı",
             "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
           },
-          "basePrice": 227,
-          "baseSalePrice": 227,
-          "price": 272,
-          "salePrice": 272,
-          "stock": 19993
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         },
         {
           "barcode": "TYBXGCJPFDPPDV3J40",
@@ -433,11 +433,11 @@
             "Özellik": "Katı",
             "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
           },
-          "basePrice": 227,
-          "baseSalePrice": 227,
-          "price": 272,
-          "salePrice": 272,
-          "stock": 19993
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -930,10 +930,10 @@
           "sku": "youlo",
           "attributes": {
             "Renk": "Siyah",
-            "Özellik": "Hava",
             "Menşei": "TR",
             "Kullanım Talimatı/Uyarıları": "Yüzeyi Temizleyin Yapıştırılacak kuru ve temiz bir bezle silin. Toz, kir ve yağ kalmamasına dikkat edin. Sticker’ı Hazırlayın Koruyucu şeffaf filmi dikkatlice kaldırın. Yapıştırma yüzeye yavaşça yapıştırın. Hava kabarcığı oluşmaması için ortadan kenarlara doğru bastırın. Son Kontrol Tamamen yapıştığından emin olun. İlk 24 saat su ve kimyasal temastan koruyun.",
-            "Tamir Edilebilirlik": "Tamir Edilmez."
+            "Tamir Edilebilirlik": "Tamir Edilmez.",
+            "Özellik": "Hava"
           },
           "basePrice": 146,
           "baseSalePrice": 146,
@@ -3821,7 +3821,7 @@
           "baseSalePrice": 341,
           "price": 409,
           "salePrice": 409,
-          "stock": 1896
+          "stock": 1894
         }
       ]
     },
@@ -3851,7 +3851,7 @@
           "baseSalePrice": 249,
           "price": 299,
           "salePrice": 299,
-          "stock": 19882
+          "stock": 19881
         }
       ]
     },
@@ -3919,30 +3919,30 @@
       ],
       "variants": [
         {
-          "barcode": "21324356787654",
-          "sku": "13ktm",
-          "attributes": {
-            "Renk": "BeyazTuruncu.13cm",
-            "Özellik": "Hava"
-          },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
-        },
-        {
           "barcode": "12524676253325",
           "sku": "13ktm",
           "attributes": {
             "Renk": "BeyazTuruncu.13cm",
             "Özellik": "Hava"
           },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "basePrice": 180,
+          "baseSalePrice": 180,
+          "price": 216,
+          "salePrice": 216,
+          "stock": 1939
+        },
+        {
+          "barcode": "21324356787654",
+          "sku": "13ktm",
+          "attributes": {
+            "Renk": "BeyazTuruncu.13cm",
+            "Özellik": "Hava"
+          },
+          "basePrice": 180,
+          "baseSalePrice": 180,
+          "price": 216,
+          "salePrice": 216,
+          "stock": 1939
         }
       ]
     },
@@ -4435,9 +4435,9 @@
           "barcode": "1897518917491837",
           "sku": "syh",
           "attributes": {
-            "Renk": "siyah",
-            "Özellik": "Hava",
-            "Menşei": "TR"
+            "Renk": "Siyah",
+            "Menşei": "TR",
+            "Özellik": "Hava"
           },
           "basePrice": 199,
           "baseSalePrice": 199,
@@ -4793,11 +4793,11 @@
           "attributes": {
             "Menşei": "TR"
           },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "basePrice": 299,
+          "baseSalePrice": 299,
+          "price": 359,
+          "salePrice": 359,
+          "stock": 1933
         },
         {
           "barcode": "29572975290749260",
@@ -4805,11 +4805,11 @@
           "attributes": {
             "Menşei": "TR"
           },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "basePrice": 299,
+          "baseSalePrice": 299,
+          "price": 359,
+          "salePrice": 359,
+          "stock": 1933
         }
       ]
     },
@@ -6066,10 +6066,10 @@
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Özellik": "Diğer",
+            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6096,17 +6096,17 @@
       ],
       "variants": [
         {
-          "barcode": "Tasarımhediyenmotosticker00032",
-          "sku": "svenm",
+          "barcode": "90290529852895",
+          "sku": "",
           "attributes": {
             "Renk": "Siyah Beyaz",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Paket Görseli (ön)": "",
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6115,17 +6115,17 @@
           "stock": 0
         },
         {
-          "barcode": "90290529852895",
-          "sku": "",
+          "barcode": "Tasarımhediyenmotosticker00032",
+          "sku": "svenm",
           "attributes": {
             "Renk": "Siyah Beyaz",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Paket Görseli (ön)": "",
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6220,10 +6220,10 @@
             "Renk": "Beyaz",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6312,8 +6312,8 @@
             "Tamir Edilebilirlik": "Tamir Edilebilir, Satıcı ile İletişime Geçiniz.",
             "Özellik": "Uzun",
             "Menşei": "TR",
-            "Üretici Adı": "Hakan Sönmez (Sönmez Sticker)",
-            "Birincil İthalatçı Adı": "hakan.sonmez.6@hs01.kep.tr"
+            "Birincil İthalatçı Adı": "hakan.sonmez.6@hs01.kep.tr",
+            "Üretici Adı": "Hakan Sönmez (Sönmez Sticker)"
           },
           "basePrice": 99,
           "baseSalePrice": 99,
@@ -6474,10 +6474,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
-            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 199,
           "baseSalePrice": 199,
@@ -6964,8 +6964,8 @@
             "Renk": "Kırmızı",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
-            "Üretici Adı": "NKT GROUP",
-            "Birincil İthalatçı Adı": "NKT GROUP"
+            "Birincil İthalatçı Adı": "NKT GROUP",
+            "Üretici Adı": "NKT GROUP"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
