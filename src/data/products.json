@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:19:22.506Z",
+  "generatedAt": "2026-12-17T20:51:19.057Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
@@ -400,40 +400,7 @@
           "baseSalePrice": 249,
           "price": 299,
           "salePrice": 299,
-          "stock": 19945
-        }
-      ]
-    },
-    {
-      "id": "1153426130",
-      "name": "Blessed Kask Sticker – Motor Kaskı İçin Premium Yazı Kaligrafik",
-      "slug": "blessed-kask-sticker-motor-kaski-icin-premium-yazi-kaligrafik-1153426130",
-      "brand": "SA Printpro",
-      "category": {
-        "id": "1999",
-        "name": "Tankpad & Sticker",
-        "slug": "tankpad-sticker"
-      },
-      "descriptionHtml": "Premium kalite kaligrafik yazı tasarımı ile motor kaskınıza şık bir görünüm kazandırın. Beyaz renk seçeneğiyle her türlü kask rengine uyum sağlar ve dikkat çekici bir kontrast oluşturur. Türkiye'de üretilmiş olup, yerel üretim desteklenmiş olur. Dayanıklı yapısı sayesinde uzun süreli kullanım için idealdir. Kolay uygulanabilir yapısıyla hızlı ve pratik bir şekilde yapıştırılabilir.",
-      "images": [
-        "https://cdn.dsmcdn.com/ty1929/prod/QC_PREP/20260605/15/1192a7ba-8612-3ca3-854e-95da8d73b17f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1921/prod/QC_PREP/20260605/15/b3da1235-ae3d-3311-b33a-7aac9666e1dd/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/ty1915/prod/QC_PREP/20260605/15/5f8225c7-163d-37ea-8937-c1a2dc406975/1_org_zoom.jpg"
-      ],
-      "variants": [
-        {
-          "barcode": "TYBK8W18JA8L8COO81",
-          "sku": "blll",
-          "attributes": {
-            "Renk": "Beyaz",
-            "Bakım Talimatları (Genel)": "Ürünün kullanım ömrünü korumak için ürüne özel bakım talimatlarını takip ediniz.",
-            "Menşei": "TR"
-          },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "stock": 19944
         }
       ]
     },
@@ -492,10 +459,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR"
           },
-          "basePrice": 199,
-          "baseSalePrice": 199,
-          "price": 239,
-          "salePrice": 239,
+          "basePrice": 198,
+          "baseSalePrice": 198,
+          "price": 238,
+          "salePrice": 238,
           "stock": 19975
         }
       ]
@@ -651,21 +618,6 @@
       ],
       "variants": [
         {
-          "barcode": "TYBXGCJPFDPPDV3J40",
-          "sku": "yrm kp",
-          "attributes": {
-            "Renk": "Beyaz",
-            "Menşei": "TR",
-            "Özellik": "Katı",
-            "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
-          },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
-        },
-        {
           "barcode": "TYBB3TF1EK3LGSW429",
           "sku": "yrm",
           "attributes": {
@@ -674,11 +626,26 @@
             "Özellik": "Katı",
             "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
           },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "basePrice": 227,
+          "baseSalePrice": 227,
+          "price": 272,
+          "salePrice": 272,
+          "stock": 19993
+        },
+        {
+          "barcode": "TYBXGCJPFDPPDV3J40",
+          "sku": "yrm kp",
+          "attributes": {
+            "Renk": "Beyaz",
+            "Menşei": "TR",
+            "Özellik": "Katı",
+            "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
+          },
+          "basePrice": 227,
+          "baseSalePrice": 227,
+          "price": 272,
+          "salePrice": 272,
+          "stock": 19993
         }
       ]
     },
@@ -4166,11 +4133,11 @@
             "Renk": "BeyazTuruncu.13cm",
             "Özellik": "Hava"
           },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "basePrice": 180,
+          "baseSalePrice": 180,
+          "price": 216,
+          "salePrice": 216,
+          "stock": 1939
         },
         {
           "barcode": "12524676253325",
@@ -4179,11 +4146,11 @@
             "Renk": "BeyazTuruncu.13cm",
             "Özellik": "Hava"
           },
-          "basePrice": 0,
-          "baseSalePrice": 0,
-          "price": 0,
-          "salePrice": 0,
-          "stock": 0
+          "basePrice": 180,
+          "baseSalePrice": 180,
+          "price": 216,
+          "salePrice": 216,
+          "stock": 1939
         }
       ]
     },
@@ -5029,8 +4996,8 @@
       ],
       "variants": [
         {
-          "barcode": "29572975290749260",
-          "sku": "ktm12",
+          "barcode": "2876824768972486752897",
+          "sku": "ktm",
           "attributes": {
             "Menşei": "TR"
           },
@@ -5041,8 +5008,8 @@
           "stock": 0
         },
         {
-          "barcode": "2876824768972486752897",
-          "sku": "ktm",
+          "barcode": "29572975290749260",
+          "sku": "ktm12",
           "attributes": {
             "Menşei": "TR"
           },
@@ -6307,10 +6274,10 @@
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Özellik": "Diğer",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (arka)": "",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6337,17 +6304,17 @@
       ],
       "variants": [
         {
-          "barcode": "Tasarımhediyenmotosticker00032",
-          "sku": "svenm",
+          "barcode": "90290529852895",
+          "sku": "",
           "attributes": {
             "Renk": "Siyah Beyaz",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
+            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6356,17 +6323,17 @@
           "stock": 0
         },
         {
-          "barcode": "90290529852895",
-          "sku": "",
+          "barcode": "Tasarımhediyenmotosticker00032",
+          "sku": "svenm",
           "attributes": {
             "Renk": "Siyah Beyaz",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
+            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6461,10 +6428,10 @@
             "Renk": "Beyaz",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6553,8 +6520,8 @@
             "Tamir Edilebilirlik": "Tamir Edilebilir, Satıcı ile İletişime Geçiniz.",
             "Özellik": "Uzun",
             "Menşei": "TR",
-            "Üretici Adı": "Hakan Sönmez (Sönmez Sticker)",
-            "Birincil İthalatçı Adı": "hakan.sonmez.6@hs01.kep.tr"
+            "Birincil İthalatçı Adı": "hakan.sonmez.6@hs01.kep.tr",
+            "Üretici Adı": "Hakan Sönmez (Sönmez Sticker)"
           },
           "basePrice": 99,
           "baseSalePrice": 99,
@@ -6715,10 +6682,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
+            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 199,
           "baseSalePrice": 199,
@@ -7172,8 +7139,8 @@
             "Renk": "Siyah",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
-            "Üretici Adı": "NKT GROUP",
-            "Birincil İthalatçı Adı": "NKT GROUP"
+            "Birincil İthalatçı Adı": "NKT GROUP",
+            "Üretici Adı": "NKT GROUP"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
