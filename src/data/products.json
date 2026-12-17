@@ -1,8 +1,249 @@
 {
-  "generatedAt": "2026-12-16T23:17:18.524Z",
+  "generatedAt": "2026-12-17T11:19:22.506Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
+    {
+      "id": "1275107758",
+      "name": "12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm",
+      "slug": "12-li-suya-dayanikli-el-yazisi-baharatlik-kavanoz-kesim-folyo-etiket-seti-43x41-cm-1275107758",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "3465",
+        "name": "Duvar Sticker",
+        "slug": "duvar-sticker"
+      },
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm Trans</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (47 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini hediye sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f232fa7d-5539-3a61-a135-85e7b24b7b4f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/c8b13bfa-3c11-3919-9da9-485bd56f75d6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/3d7c79b3-7d6e-3a4c-b545-3d467641ec4e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/dc66b41b-9198-3516-b801-9609b8b38076/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/4d16a974-b27d-3730-b1eb-007df3cc6db2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/e3e540f3-49a1-37aa-bfda-69e9086822c8/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "SAP-MUT-0187-STD-GOLD",
+          "sku": "SAP-MUT-0187-STD-GOLD",
+          "attributes": {
+            "Boyut/Ebat": "40 x 30"
+          },
+          "basePrice": 429.9,
+          "baseSalePrice": 339.9,
+          "price": 516,
+          "salePrice": 408,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": "1275106175",
+      "name": "12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm",
+      "slug": "12-li-suya-dayanikli-el-yazisi-baharatlik-kavanoz-kesim-folyo-etiket-seti-43x41-cm-1275106175",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "3465",
+        "name": "Duvar Sticker",
+        "slug": "duvar-sticker"
+      },
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm Trans</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (47 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini hediye sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f232fa7d-5539-3a61-a135-85e7b24b7b4f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/c8b13bfa-3c11-3919-9da9-485bd56f75d6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/3d7c79b3-7d6e-3a4c-b545-3d467641ec4e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/dc66b41b-9198-3516-b801-9609b8b38076/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/4d16a974-b27d-3730-b1eb-007df3cc6db2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/e3e540f3-49a1-37aa-bfda-69e9086822c8/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "SAP-MUT-0187-STD-GUMS",
+          "sku": "SAP-MUT-0187-STD-GUMS",
+          "attributes": {
+            "Boyut/Ebat": "40 x 30"
+          },
+          "basePrice": 429.9,
+          "baseSalePrice": 339.9,
+          "price": 516,
+          "salePrice": 408,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": "1275104034",
+      "name": "6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo 56x21 cm",
+      "slug": "6-li-arac-ic-ayna-hediye-paketi-seni-seviyorum-dikkatli-sur-kesim-folyo-56x21-cm-1275104034",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "1973",
+        "name": "Arma Sticker & Fosfor Şerit",
+        "slug": "arma-sticker-fosfor-serit"
+      },
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo Sticker Seti 34x</h3> <ul> <li><strong>Ölçü:</strong> 34 × 26 cm (131 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f2983cda-9d61-3941-b42e-5b99927af709/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/2606378c-00ff-3bef-af8e-1b31dfcbb4e3/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/0997c34a-4046-3f4f-96ff-2d1b373a0be2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/9ab50cd0-c6dc-3621-82ca-a19c81735f72/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/5a361e6a-06f9-3ddc-a2d0-9423cfd9d4ad/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/5f1b5bc9-9f6d-3a30-9691-37dfc0a8aeb2/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "SAP-OTO-0007-SET6-LACV",
+          "sku": "SAP-OTO-0007-SET6-LACV",
+          "attributes": {
+            "Renk": "Lacivert",
+            "Menşei": "TR"
+          },
+          "basePrice": 409.9,
+          "baseSalePrice": 329.9,
+          "price": 492,
+          "salePrice": 396,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": "1275104021",
+      "name": "12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm",
+      "slug": "12-li-suya-dayanikli-el-yazisi-baharatlik-kavanoz-kesim-folyo-etiket-seti-43x41-cm-1275104021",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "3465",
+        "name": "Duvar Sticker",
+        "slug": "duvar-sticker"
+      },
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm Trans</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (47 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini hediye sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f232fa7d-5539-3a61-a135-85e7b24b7b4f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/c8b13bfa-3c11-3919-9da9-485bd56f75d6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/3d7c79b3-7d6e-3a4c-b545-3d467641ec4e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/dc66b41b-9198-3516-b801-9609b8b38076/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/4d16a974-b27d-3730-b1eb-007df3cc6db2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/e3e540f3-49a1-37aa-bfda-69e9086822c8/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "SAP-MUT-0187-STD-YESL",
+          "sku": "SAP-MUT-0187-STD-YESL",
+          "attributes": {
+            "Boyut/Ebat": "40 x 30"
+          },
+          "basePrice": 389.9,
+          "baseSalePrice": 309.9,
+          "price": 468,
+          "salePrice": 372,
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "id": "1275103836",
+      "name": "6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo 56x21 cm",
+      "slug": "6-li-arac-ic-ayna-hediye-paketi-seni-seviyorum-dikkatli-sur-kesim-folyo-56x21-cm-1275103836",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "1973",
+        "name": "Arma Sticker & Fosfor Şerit",
+        "slug": "arma-sticker-fosfor-serit"
+      },
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo Sticker Seti 34x</h3> <ul> <li><strong>Ölçü:</strong> 34 × 26 cm (131 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f2983cda-9d61-3941-b42e-5b99927af709/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/2606378c-00ff-3bef-af8e-1b31dfcbb4e3/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/0997c34a-4046-3f4f-96ff-2d1b373a0be2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/9ab50cd0-c6dc-3621-82ca-a19c81735f72/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/5a361e6a-06f9-3ddc-a2d0-9423cfd9d4ad/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/5f1b5bc9-9f6d-3a30-9691-37dfc0a8aeb2/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "SAP-OTO-0007-SET6-GUMS",
+          "sku": "SAP-OTO-0007-SET6-GUMS",
+          "attributes": {
+            "Renk": "Gümüş",
+            "Menşei": "TR"
+          },
+          "basePrice": 439.9,
+          "baseSalePrice": 349.9,
+          "price": 528,
+          "salePrice": 420,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": "1275103789",
+      "name": "12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm",
+      "slug": "12-li-suya-dayanikli-el-yazisi-baharatlik-kavanoz-kesim-folyo-etiket-seti-43x41-cm-1275103789",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "3465",
+        "name": "Duvar Sticker",
+        "slug": "duvar-sticker"
+      },
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm Trans</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (47 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini hediye sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f232fa7d-5539-3a61-a135-85e7b24b7b4f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/c8b13bfa-3c11-3919-9da9-485bd56f75d6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/3d7c79b3-7d6e-3a4c-b545-3d467641ec4e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/dc66b41b-9198-3516-b801-9609b8b38076/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/4d16a974-b27d-3730-b1eb-007df3cc6db2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/e3e540f3-49a1-37aa-bfda-69e9086822c8/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "SAP-MUT-0187-STD-KIRM",
+          "sku": "SAP-MUT-0187-STD-KIRM",
+          "attributes": {
+            "Boyut/Ebat": "40 x 30"
+          },
+          "basePrice": 389.9,
+          "baseSalePrice": 309.9,
+          "price": 468,
+          "salePrice": 372,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": "1275103740",
+      "name": "6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo 56x21 cm",
+      "slug": "6-li-arac-ic-ayna-hediye-paketi-seni-seviyorum-dikkatli-sur-kesim-folyo-56x21-cm-1275103740",
+      "brand": "SA Printpro",
+      "category": {
+        "id": "1973",
+        "name": "Arma Sticker & Fosfor Şerit",
+        "slug": "arma-sticker-fosfor-serit"
+      },
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo Sticker Seti 34x</h3> <ul> <li><strong>Ölçü:</strong> 34 × 26 cm (131 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "images": [
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f2983cda-9d61-3941-b42e-5b99927af709/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/2606378c-00ff-3bef-af8e-1b31dfcbb4e3/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/0997c34a-4046-3f4f-96ff-2d1b373a0be2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2065/prod/QC_PREP/20261216/19/9ab50cd0-c6dc-3621-82ca-a19c81735f72/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/5a361e6a-06f9-3ddc-a2d0-9423cfd9d4ad/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/5f1b5bc9-9f6d-3a30-9691-37dfc0a8aeb2/1_org_zoom.jpg"
+      ],
+      "variants": [
+        {
+          "barcode": "SAP-OTO-0007-SET6-MBYZ",
+          "sku": "SAP-OTO-0007-SET6-MBYZ",
+          "attributes": {
+            "Renk": "Mat Beyaz",
+            "Menşei": "TR"
+          },
+          "basePrice": 412.38,
+          "baseSalePrice": 329.9,
+          "price": 495,
+          "salePrice": 396,
+          "stock": 50
+        }
+      ]
+    },
     {
       "id": "1264789536",
       "name": "Hoşgeldin 2027 mutlu yıllar folyo sticker duvar yılbaşı cam vitrin etiket süs",
@@ -593,8 +834,8 @@
           "sku": "drft",
           "attributes": {
             "Menşei": "TR",
-            "Paket Görseli (arka)": "",
-            "Paket Görseli (ön)": ""
+            "Paket Görseli (ön)": "",
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 221,
           "baseSalePrice": 221,
@@ -3851,7 +4092,7 @@
           "baseSalePrice": 249,
           "price": 299,
           "salePrice": 299,
-          "stock": 19880
+          "stock": 19879
         }
       ]
     },
@@ -6096,17 +6337,17 @@
       ],
       "variants": [
         {
-          "barcode": "90290529852895",
-          "sku": "",
+          "barcode": "Tasarımhediyenmotosticker00032",
+          "sku": "svenm",
           "attributes": {
             "Renk": "Siyah Beyaz",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Paket Görseli (ön)": "",
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6115,17 +6356,17 @@
           "stock": 0
         },
         {
-          "barcode": "Tasarımhediyenmotosticker00032",
-          "sku": "svenm",
+          "barcode": "90290529852895",
+          "sku": "",
           "attributes": {
             "Renk": "Siyah Beyaz",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
             "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Paket Görseli (ön)": "",
+            "Paket Görseli (arka)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6474,10 +6715,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
-            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 199,
           "baseSalePrice": 199,
