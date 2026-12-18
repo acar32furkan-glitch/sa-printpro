@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:51:45.399Z",
+  "generatedAt": "2026-12-18T20:52:21.431Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
@@ -13,7 +13,7 @@
         "name": "Duvar Sticker",
         "slug": "duvar-sticker"
       },
-      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm Trans</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (47 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini hediye sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (96 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>Paket İçeriği:</strong> bantlı + SA Türkçe resimli uygulama kılavuzu</li> <li><strong>Renk Tavsiyesi:</strong> Koyu ve füme cam yüzeylerde en yüksek görünürlük için Mat Beyaz, Metalik Gold veya Reflektör önerilir</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
       "images": [
         "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f232fa7d-5539-3a61-a135-85e7b24b7b4f/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/c8b13bfa-3c11-3919-9da9-485bd56f75d6/1_org_zoom.jpg",
@@ -29,11 +29,11 @@
           "attributes": {
             "Boyut/Ebat": "40 x 30"
           },
-          "basePrice": 429.9,
-          "baseSalePrice": 339.9,
-          "price": 516,
-          "salePrice": 408,
-          "stock": 50
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -47,7 +47,7 @@
         "name": "Duvar Sticker",
         "slug": "duvar-sticker"
       },
-      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm Trans</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (47 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini hediye sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (96 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>Paket İçeriği:</strong> bantlı + SA Türkçe resimli uygulama kılavuzu</li> <li><strong>Renk Tavsiyesi:</strong> Koyu ve füme cam yüzeylerde en yüksek görünürlük için Mat Beyaz, Metalik Gold veya Reflektör önerilir</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
       "images": [
         "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f232fa7d-5539-3a61-a135-85e7b24b7b4f/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/c8b13bfa-3c11-3919-9da9-485bd56f75d6/1_org_zoom.jpg",
@@ -63,11 +63,11 @@
           "attributes": {
             "Boyut/Ebat": "40 x 30"
           },
-          "basePrice": 429.9,
-          "baseSalePrice": 339.9,
-          "price": 516,
-          "salePrice": 408,
-          "stock": 50
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -81,7 +81,7 @@
         "name": "Arma Sticker & Fosfor Şerit",
         "slug": "arma-sticker-fosfor-serit"
       },
-      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo Sticker Seti 34x</h3> <ul> <li><strong>Ölçü:</strong> 34 × 26 cm (131 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo 56x21 cm</h3> <ul> <li><strong>Ölçü:</strong> 56 × 21 cm (46 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>Paket İçeriği:</strong> bantlı seti + SA Türkçe resimli uygulama kılavuzu</li> <li><strong>Renk Tavsiyesi:</strong> Koyu ve füme cam yüzeylerde en yüksek görünürlük için Mat Beyaz, Metalik Gold veya Reflektör önerilir</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
       "images": [
         "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f2983cda-9d61-3941-b42e-5b99927af709/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/2606378c-00ff-3bef-af8e-1b31dfcbb4e3/1_org_zoom.jpg",
@@ -98,11 +98,11 @@
             "Renk": "Lacivert",
             "Menşei": "TR"
           },
-          "basePrice": 409.9,
-          "baseSalePrice": 329.9,
-          "price": 492,
-          "salePrice": 396,
-          "stock": 50
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -150,7 +150,7 @@
         "name": "Arma Sticker & Fosfor Şerit",
         "slug": "arma-sticker-fosfor-serit"
       },
-      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo Sticker Seti 34x</h3> <ul> <li><strong>Ölçü:</strong> 34 × 26 cm (131 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo 56x21 cm</h3> <ul> <li><strong>Ölçü:</strong> 56 × 21 cm (46 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>Paket İçeriği:</strong> bantlı seti + SA Türkçe resimli uygulama kılavuzu</li> <li><strong>Renk Tavsiyesi:</strong> Koyu ve füme cam yüzeylerde en yüksek görünürlük için Mat Beyaz, Metalik Gold veya Reflektör önerilir</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
       "images": [
         "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f2983cda-9d61-3941-b42e-5b99927af709/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/2606378c-00ff-3bef-af8e-1b31dfcbb4e3/1_org_zoom.jpg",
@@ -167,11 +167,11 @@
             "Renk": "Gümüş",
             "Menşei": "TR"
           },
-          "basePrice": 439.9,
-          "baseSalePrice": 349.9,
-          "price": 528,
-          "salePrice": 420,
-          "stock": 50
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -185,7 +185,7 @@
         "name": "Duvar Sticker",
         "slug": "duvar-sticker"
       },
-      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm Trans</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (47 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini hediye sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 12'li Suya Dayanıklı El Yazısı Baharatlık Kavanoz Kesim Folyo Etiket Seti 43x41 cm</h3> <ul> <li><strong>Ölçü:</strong> 43 × 41 cm (96 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf ve güneşe dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>Paket İçeriği:</strong> bantlı + SA Türkçe resimli uygulama kılavuzu</li> <li><strong>Renk Tavsiyesi:</strong> Koyu ve füme cam yüzeylerde en yüksek görünürlük için Mat Beyaz, Metalik Gold veya Reflektör önerilir</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
       "images": [
         "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f232fa7d-5539-3a61-a135-85e7b24b7b4f/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/c8b13bfa-3c11-3919-9da9-485bd56f75d6/1_org_zoom.jpg",
@@ -201,11 +201,11 @@
           "attributes": {
             "Boyut/Ebat": "40 x 30"
           },
-          "basePrice": 389.9,
-          "baseSalePrice": 309.9,
-          "price": 468,
-          "salePrice": 372,
-          "stock": 50
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -219,7 +219,7 @@
         "name": "Arma Sticker & Fosfor Şerit",
         "slug": "arma-sticker-fosfor-serit"
       },
-      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo Sticker Seti 34x</h3> <ul> <li><strong>Ölçü:</strong> 34 × 26 cm (131 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>SA Özel Paket İçeriği:</strong> + resimli Türkçe uygulama kılavuzu + 45 sn QR video kartı + sürpriz mini sticker</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
+      "descriptionHtml": "<div id=\"rich-content-wrapper\"> <h3>SA Printpro 6'lı Araç İç Ayna Hediye Paketi Seni Seviyorum Dikkatli Sür Kesim Folyo 56x21 cm</h3> <ul> <li><strong>Ölçü:</strong> 56 × 21 cm (46 parça arka plansız kesim)</li> <li><strong>Malzeme:</strong> Kağıt değil, 1. sınıf suya ve güneşe dayanıklı dış mekan folyosu</li> <li><strong>Kolay Uygulama:</strong> Şeffaf transfer taşıyıcı bant üzerinde hizalı hazır gönderilir</li> <li><strong>Paket İçeriği:</strong> bantlı seti + SA Türkçe resimli uygulama kılavuzu</li> <li><strong>Renk Tavsiyesi:</strong> Koyu ve füme cam yüzeylerde en yüksek görünürlük için Mat Beyaz, Metalik Gold veya Reflektör önerilir</li> <li><strong>İz Bırakmaz:</strong> Fön makinesi ile hafif ısıtılarak yüzeye zarar vermeden çıkarılabilir</li> </ul> </div>",
       "images": [
         "https://cdn.dsmcdn.com/ty2066/prod/QC_PREP/20261216/19/f2983cda-9d61-3941-b42e-5b99927af709/1_org_zoom.jpg",
         "https://cdn.dsmcdn.com/ty2067/prod/QC_PREP/20261216/19/2606378c-00ff-3bef-af8e-1b31dfcbb4e3/1_org_zoom.jpg",
@@ -236,11 +236,11 @@
             "Renk": "Mat Beyaz",
             "Menşei": "TR"
           },
-          "basePrice": 412.38,
-          "baseSalePrice": 329.9,
-          "price": 495,
-          "salePrice": 396,
-          "stock": 50
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -272,7 +272,7 @@
           "baseSalePrice": 249.9,
           "price": 300,
           "salePrice": 300,
-          "stock": 19997
+          "stock": 19996
         },
         {
           "barcode": "356847365265745",
@@ -801,8 +801,8 @@
           "sku": "drft",
           "attributes": {
             "Menşei": "TR",
-            "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (arka)": "",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 221,
           "baseSalePrice": 221,
@@ -4081,30 +4081,30 @@
       ],
       "variants": [
         {
-          "barcode": "2134567235668",
-          "sku": "13ktm",
-          "attributes": {
-            "Renk": "SiyahTuruncu.20cm",
-            "Özellik": "Hava"
-          },
-          "basePrice": 199,
-          "baseSalePrice": 199,
-          "price": 239,
-          "salePrice": 239,
-          "stock": 1976
-        },
-        {
           "barcode": "1325467898254",
           "sku": "13ktm",
           "attributes": {
             "Renk": "SiyahTuruncu.20cm",
             "Özellik": "Hava"
           },
-          "basePrice": 199,
-          "baseSalePrice": 199,
-          "price": 239,
-          "salePrice": 239,
-          "stock": 1976
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
+        },
+        {
+          "barcode": "2134567235668",
+          "sku": "13ktm",
+          "attributes": {
+            "Renk": "SiyahTuruncu.20cm",
+            "Özellik": "Hava"
+          },
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -4127,30 +4127,30 @@
       ],
       "variants": [
         {
-          "barcode": "21324356787654",
-          "sku": "13ktm",
-          "attributes": {
-            "Renk": "BeyazTuruncu.13cm",
-            "Özellik": "Hava"
-          },
-          "basePrice": 180,
-          "baseSalePrice": 180,
-          "price": 216,
-          "salePrice": 216,
-          "stock": 1939
-        },
-        {
           "barcode": "12524676253325",
           "sku": "13ktm",
           "attributes": {
             "Renk": "BeyazTuruncu.13cm",
             "Özellik": "Hava"
           },
-          "basePrice": 180,
-          "baseSalePrice": 180,
-          "price": 216,
-          "salePrice": 216,
-          "stock": 1939
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
+        },
+        {
+          "barcode": "21324356787654",
+          "sku": "13ktm",
+          "attributes": {
+            "Renk": "BeyazTuruncu.13cm",
+            "Özellik": "Hava"
+          },
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -6274,10 +6274,10 @@
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Özellik": "Diğer",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6311,10 +6311,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (arka)": "",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6330,10 +6330,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (arka)": "",
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6428,10 +6428,10 @@
             "Renk": "Beyaz",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6682,10 +6682,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
+            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
-            "Paket Görseli (ön)": ""
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
           },
           "basePrice": 199,
           "baseSalePrice": 199,
