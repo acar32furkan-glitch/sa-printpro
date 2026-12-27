@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:29:41.777Z",
+  "generatedAt": "2026-12-27T21:10:01.638Z",
   "pricingVersion": "2026-11-16-v1",
   "priceMultiplier": 1.2,
   "products": [
@@ -459,10 +459,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR"
           },
-          "basePrice": 249,
-          "baseSalePrice": 249,
-          "price": 299,
-          "salePrice": 299,
+          "basePrice": 199,
+          "baseSalePrice": 199,
+          "price": 239,
+          "salePrice": 239,
           "stock": 19972
         }
       ]
@@ -559,10 +559,10 @@
             "Kullanım Talimatı/Uyarıları": "Temiz yüzeye görseldeki şekilde yapıştırırsanız aynı görüntüyü alcaksınız.",
             "Paket Görseli (ön)": ""
           },
-          "basePrice": 199,
-          "baseSalePrice": 199,
-          "price": 239,
-          "salePrice": 239,
+          "basePrice": 170,
+          "baseSalePrice": 170,
+          "price": 204,
+          "salePrice": 204,
           "stock": 19804
         }
       ]
@@ -626,11 +626,11 @@
             "Özellik": "Katı",
             "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
           },
-          "basePrice": 227,
-          "baseSalePrice": 227,
-          "price": 272,
-          "salePrice": 272,
-          "stock": 19993
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         },
         {
           "barcode": "TYBB3TF1EK3LGSW429",
@@ -641,11 +641,11 @@
             "Özellik": "Katı",
             "Kullanım Talimatı/Uyarıları": "jantları iyice yıkayıp silin"
           },
-          "basePrice": 227,
-          "baseSalePrice": 227,
-          "price": 272,
-          "salePrice": 272,
-          "stock": 19993
+          "basePrice": 0,
+          "baseSalePrice": 0,
+          "price": 0,
+          "salePrice": 0,
+          "stock": 0
         }
       ]
     },
@@ -801,8 +801,8 @@
           "sku": "drft",
           "attributes": {
             "Menşei": "TR",
-            "Paket Görseli (ön)": "",
-            "Paket Görseli (arka)": ""
+            "Paket Görseli (arka)": "",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 221,
           "baseSalePrice": 221,
@@ -1389,7 +1389,7 @@
           "baseSalePrice": 621,
           "price": 745,
           "salePrice": 745,
-          "stock": 9982
+          "stock": 9981
         }
       ]
     },
@@ -2377,7 +2377,7 @@
           "baseSalePrice": 281,
           "price": 337,
           "salePrice": 337,
-          "stock": 980
+          "stock": 979
         }
       ]
     },
@@ -4026,10 +4026,10 @@
             "Renk": "Çok Renkli",
             "Bakım Talimatları (Genel)": "Ürünün kullanım ömrünü korumak için ürüne özel bakım talimatlarını takip ediniz."
           },
-          "basePrice": 188,
-          "baseSalePrice": 188,
-          "price": 226,
-          "salePrice": 226,
+          "basePrice": 187,
+          "baseSalePrice": 187,
+          "price": 224,
+          "salePrice": 224,
           "stock": 20000
         }
       ]
@@ -4057,10 +4057,10 @@
             "Menşei": "TR",
             "Bakım Talimatları (Genel)": "Ürünün kullanım ömrünü korumak için ürüne özel bakım talimatlarını takip ediniz."
           },
-          "basePrice": 188,
-          "baseSalePrice": 188,
-          "price": 226,
-          "salePrice": 226,
+          "basePrice": 187,
+          "baseSalePrice": 187,
+          "price": 224,
+          "salePrice": 224,
           "stock": 19879
         }
       ]
@@ -4083,7 +4083,7 @@
       ],
       "variants": [
         {
-          "barcode": "2134567235668",
+          "barcode": "1325467898254",
           "sku": "13ktm",
           "attributes": {
             "Renk": "SiyahTuruncu.20cm",
@@ -4096,7 +4096,7 @@
           "stock": 0
         },
         {
-          "barcode": "1325467898254",
+          "barcode": "2134567235668",
           "sku": "13ktm",
           "attributes": {
             "Renk": "SiyahTuruncu.20cm",
@@ -4998,8 +4998,8 @@
       ],
       "variants": [
         {
-          "barcode": "29572975290749260",
-          "sku": "ktm12",
+          "barcode": "2876824768972486752897",
+          "sku": "ktm",
           "attributes": {
             "Menşei": "TR"
           },
@@ -5010,8 +5010,8 @@
           "stock": 0
         },
         {
-          "barcode": "2876824768972486752897",
-          "sku": "ktm",
+          "barcode": "29572975290749260",
+          "sku": "ktm12",
           "attributes": {
             "Menşei": "TR"
           },
@@ -6313,10 +6313,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6332,10 +6332,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Diğer",
-            "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
             "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
+            "Paket Görseli (ön)": ""
           },
           "basePrice": 0,
           "baseSalePrice": 0,
@@ -6522,8 +6522,8 @@
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilebilir, Satıcı ile İletişime Geçiniz.",
             "Özellik": "Uzun",
-            "Üretici Adı": "Hakan Sönmez (Sönmez Sticker)",
-            "Birincil İthalatçı Adı": "hakan.sonmez.6@hs01.kep.tr"
+            "Birincil İthalatçı Adı": "hakan.sonmez.6@hs01.kep.tr",
+            "Üretici Adı": "Hakan Sönmez (Sönmez Sticker)"
           },
           "basePrice": 99,
           "baseSalePrice": 99,
@@ -6684,10 +6684,10 @@
             "Tamir Edilebilirlik": "Tamir Edilmez.",
             "Menşei": "TR",
             "Özellik": "Kendinden Yapışkanlı",
+            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr",
             "Paket Görseli (ön)": "",
             "Paket Görseli (arka)": "",
-            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)",
-            "Birincil İthalatçı Adı": "bahar.saracoglu@hs03.kep.tr"
+            "Üretici Adı": "BAHAR SARAÇOĞLU (Eyba Ticaret)"
           },
           "basePrice": 199,
           "baseSalePrice": 199,
@@ -7142,8 +7142,8 @@
             "Renk": "Siyah",
             "Menşei": "TR",
             "Tamir Edilebilirlik": "Tamir Edilmez.",
-            "Üretici Adı": "NKT GROUP",
-            "Birincil İthalatçı Adı": "NKT GROUP"
+            "Birincil İthalatçı Adı": "NKT GROUP",
+            "Üretici Adı": "NKT GROUP"
           },
           "basePrice": 0,
           "baseSalePrice": 0,
